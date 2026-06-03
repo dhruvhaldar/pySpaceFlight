@@ -96,9 +96,9 @@ This will execute the simulation and generate the following plots in the `images
     
     A top-down representation of the orbital mechanics involved in the mission:
     *   **Earth**: Represented by the central blue circle.
-    *   **Parking Orbit (Green)**: The initial Low Earth Orbit (LEO) achieved after ascent.
-    *   **Geo Transfer Orbit (Yellow)**: The elliptical Hohmann transfer orbit used to travel from LEO to GEO.
-    *   **GEO (Red)**: The target Geostationary Orbit at approximately 35,786 km altitude.
+    *   **Parking Orbit (Cyan)**: The initial Low Earth Orbit (LEO) achieved after ascent.
+    *   **Geo Transfer Orbit (Orange)**: The elliptical Hohmann transfer orbit used to travel from LEO to GEO.
+    *   **GEO (Purple)**: The target Geostationary Orbit at approximately 35,786 km altitude.
 
     ![Orbit Visualization](images/orbit_viz.png)
 

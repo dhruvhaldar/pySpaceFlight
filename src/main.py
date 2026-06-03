@@ -167,12 +167,12 @@ def plot_results(rocket, elements, r1, r2):
     # Parking Orbit (simplified as circular)
     x_parking = r1 * np.cos(theta)
     y_parking = r1 * np.sin(theta)
-    plt.plot(x_parking/1000, y_parking/1000, color='tab:green', linestyle='--', label='Parking Orbit')
+    plt.plot(x_parking/1000, y_parking/1000, color='tab:cyan', linestyle='--', label='Parking Orbit')
     
     # Target Orbit (GEO)
     x_geo = r2 * np.cos(theta)
     y_geo = r2 * np.sin(theta)
-    plt.plot(x_geo/1000, y_geo/1000, color='tab:red', linestyle='--', label='GEO')
+    plt.plot(x_geo/1000, y_geo/1000, color='tab:purple', linestyle='--', label='GEO')
     
     # Transfer Orbit
     # Ellipse with a = (r1+r2)/2, e = (r2-r1)/(r2+r1)
