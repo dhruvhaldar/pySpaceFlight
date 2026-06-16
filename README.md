@@ -84,23 +84,23 @@ This will execute the simulation and generate the following plots in the `images
     *   **Dynamic Pressure (Q) vs Time**: Monitors aerodynamic stress (Max Q) to ensure structural integrity.
     *   **Acceleration vs Time**: Displays the g-forces experienced by the vehicle, peaking before stage separation.
 
-    ![Ascent Profile](images/ascent_profile.png)
+    ![4 graphs showing rocket ascent over time: Altitude reaches ~150km, Velocity increases exponentially to ~8000m/s, Dynamic Pressure peaks early and drops to zero, Acceleration shows two stages peaking around 4-5g.](images/ascent_profile.png)
 
 2.  **Trajectory**:
     
     A 2D cross-section of the flight path, plotting **Altitude** against **Downrange Distance**. This visualizes the gravity turn maneuver, where the rocket tilts to gain horizontal velocity while ascending, optimizing its path to orbit.
 
-    ![Trajectory](images/trajectory.png)
+    ![Line graph showing the rocket's 2D flight path curving upwards and horizontally to reach orbit. Altitude goes up to ~150km while downrange distance reaches ~1500km.](images/trajectory.png)
 
 3.  **Orbit Visualization**:
     
     A top-down representation of the orbital mechanics involved in the mission:
     *   **Earth**: Represented by the central blue circle.
     *   **Parking Orbit (Green)**: The initial Low Earth Orbit (LEO) achieved after ascent.
-    *   **Geo Transfer Orbit (Yellow)**: The elliptical Hohmann transfer orbit used to travel from LEO to GEO.
+    *   **Geo Transfer Orbit (Orange)**: The elliptical Hohmann transfer orbit used to travel from LEO to GEO.
     *   **GEO (Red)**: The target Geostationary Orbit at approximately 35,786 km altitude.
 
-    ![Orbit Visualization](images/orbit_viz.png)
+    ![Top-down visualization of orbits around Earth: a small green inner circle (Parking Orbit), a large red outer circle (GEO), and an elliptical orange path connecting them (Hohmann Transfer).](images/orbit_viz.png)
 
 ### Example Output
 
